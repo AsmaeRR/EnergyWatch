@@ -1,0 +1,8 @@
+.env
+*.log
+*.aux
+*.out
+*.toc
+__pycache__/
+.venv/
+venv/
