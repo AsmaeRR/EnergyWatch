@@ -6,3 +6,6 @@
 __pycache__/
 .venv/
 venv/
+GUIDE_DU_CODE.md
+RAPPORT_plan.md
+reset_admin.py
