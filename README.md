@@ -260,6 +260,3 @@ Pour régénérer les données de démonstration : `python simulator.py --reset`
 | Page inaccessible depuis Windows | Redirection de port VirtualBox (section 4) ; en dernier recours `sudo ufw allow 8501` |
 | Interface lente | Donner 4 Go de mémoire et 2 processeurs à la VM |
 
-## 11. Description du code
-
-Voir **GUIDE_DU_CODE.md** : rôle de chaque fichier, trajet d'une donnée et « où modifier quoi ».
